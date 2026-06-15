@@ -1,0 +1,6 @@
+{
+  "name": "Waktu Sholat",
+  "description": "Aplikasi notifikasi waktu sholat akurat berdasarkan lokasi GPS dengan kompas Kiblat dan jurnal harian.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
